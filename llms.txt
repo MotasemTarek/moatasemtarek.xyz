@@ -10,6 +10,7 @@
 
 ## Pages
 - [Services](https://moatasemtarek.xyz/services)
+- [Request a service](https://moatasemtarek.xyz/request)
 - [Work](https://moatasemtarek.xyz/work)
 - [About](https://moatasemtarek.xyz/about)
 - [Contact](https://moatasemtarek.xyz/contact): WhatsApp +20 109 505 3112
