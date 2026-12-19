@@ -8,6 +8,11 @@
 - SUTRA: conversion rate from 1% to 3% and around 30% more online sales after a store redesign
 - Operations: 15K+ orders a month across brands, up to 90% delivery success, 17 branches on one system
 
+## Recent store builds
+- Sharawy Coffee (sharawyeg.com): Shopify store for a specialty-coffee café chain
+- Wear House (wearhouse-eg.com): Arabic Shopify store for an Egyptian menswear brand
+- SUTRA (sutra-stores.com), Motion Stores (motionshop.online), Matjar El Marah (matjaralmarah.shop)
+
 ## Pages
 - [Services](https://moatasemtarek.xyz/services)
 - [Request a service](https://moatasemtarek.xyz/request)
